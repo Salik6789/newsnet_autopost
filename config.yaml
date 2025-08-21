@@ -1,0 +1,95 @@
+
+# Настройка категорий и источников (добавляйте свои при желании)
+categories:
+  world:
+    title: "Мировые новости"
+    urgent_keywords: ["breaking","urgent","срочно","немедленно","⚠️","earthquake","strike","attack","обстрел","взрыв","катастроф"]
+    footer_text: ""  # впишите свой t.me/...
+    sources:
+      # BBC, NYTimes, Белый дом, Reuters, AP
+      - "https://feeds.bbci.co.uk/news/rss.xml"
+      - "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+      - "https://www.whitehouse.gov/briefing-room/feed/"
+      - "https://feeds.reuters.com/reuters/worldNews"
+      - "https://www.apnews.com/apf-intlnews?output=rss"
+  russia:
+    title: "Новости России"
+    urgent_keywords: ["срочно","молния","экстренно","штурм","обстрел","взрыв","эвакуац","катастроф"]
+    footer_text: ""
+    sources:
+      - "https://tass.com/rss/v2.xml"
+      - "https://www.rbc.ru/story/news.rss"
+      - "https://www.interfax.ru/rss.asp"
+      - "https://www.kommersant.ru/RSS/news.xml"
+      - "https://www.kremlin.ru/events/all/feed"
+  svo:
+    title: "Новости СВО"
+    urgent_keywords: ["молния","срочно","обстрел","ракет","удар","бавовна","артиллер","дроны","эвакуац"]
+    footer_text: ""
+    sources:
+      - "https://www.mil.ru/rss"
+      - "https://www.iswresearch.org/feeds/posts/default?alt=rss"
+      - "https://t.me/s/mod_russia"
+      - "https://t.me/s/GeneralStaffZSU"
+      - "https://t.me/s/rian_ru"
+  ai:
+    title: "Новости ИИ"
+    urgent_keywords: ["new model","released","security","safety","vulnerability","утечка","взлом"]
+    footer_text: ""
+    sources:
+      - "https://openai.com/blog/rss.xml"
+      - "https://ai.googleblog.com/atom.xml"
+      - "https://www.deepmind.com/blog/rss.xml"
+      - "https://www.anthropic.com/news.xml"
+      - "https://ai.facebook.com/blog/rss/"
+  sports:
+    title: "Новости спорта"
+    urgent_keywords: ["final","transfer","injury","breaking","срочно","финал","скандал","дисквалиф"]
+    footer_text: ""
+    sources:
+      - "https://www.espn.com/espn/rss/news"
+      - "https://www.skysports.com/rss/12040"
+      - "https://www.bbc.co.uk/sport/rss.xml"
+      - "https://www.uefa.com/rssfeed/uefaeuropaleague/rss.xml"
+      - "https://www.fifa.com/rss-feeds/news"
+  tech:
+    title: "Новости технологий"
+    urgent_keywords: ["breaking","vulnerability","zero-day","security","patch","уязвим","релиз","анонс"]
+    footer_text: ""
+    sources:
+      - "https://www.theverge.com/rss/index.xml"
+      - "https://feeds.arstechnica.com/arstechnica/index/"
+      - "https://techcrunch.com/feed/"
+      - "https://www.wired.com/feed/rss"
+      - "https://www.engadget.com/rss.xml"
+  gaming:
+    title: "Новости гейминга"
+    urgent_keywords: ["release","patch","delay","leak","утечка","релиз","анонс","перенос"]
+    footer_text: ""
+    sources:
+      - "https://feeds.feedburner.com/ign/all"
+      - "https://www.pcgamer.com/rss/"
+      - "https://www.eurogamer.net/feed/news"
+      - "https://blog.playstation.com/feed/"
+      - "https://news.xbox.com/en-us/feed/"
+  cyber:
+    title: "Кибербезопасность"
+    urgent_keywords: ["zero-day","cve-","critical","ransomware","data breach","утечка","эксплойт","уязвим","патч"]
+    footer_text: ""
+    sources:
+      - "https://www.cisa.gov/news-events/cybersecurity-advisories/all.xml"
+      - "https://www.bleepingcomputer.com/feed/"
+      - "https://krebsonsecurity.com/feed/"
+      - "https://feeds.feedburner.com/TheHackersNews"
+      - "https://www.nist.gov/news-events/cybersecurity/rss.xml"
+
+# Особыe профили X через Nitter (без логина)
+nitter_profiles:
+  - "https://nitter.net/elonmusk/rss"
+  - "https://nitter.net/realDonaldTrump/rss"
+  - "https://nitter.net/ZelenskyyUa/rss"
+
+# Публичные страницы Telegram (лента /s/)
+telegram_pages:
+  - "https://t.me/s/V_Zelenskiy_official"
+  - "https://t.me/s/medvedev_telegram"
